@@ -1,8 +1,8 @@
 import os
 from pathlib import Path
 
-TEXT = "Tip: Date every leftover container like evidence; future you will still sniff it and rule the case 'probably fine.'\n"
+TIP = "Tip: Date leftovers like evidence; you'll sniff the suspect and acquit it hungry."
 
-output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output").expanduser()
+output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output")
 output_dir.mkdir(parents=True, exist_ok=True)
-(output_dir / "entry.txt").write_text(TEXT, encoding="utf-8")
+(output_dir / "entry.txt").write_text(TIP + "\n", encoding="utf-8")
